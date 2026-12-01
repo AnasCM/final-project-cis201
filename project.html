@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دروب السعودية | اكتشف جمال المملكة</title>
+    <link rel="stylesheet" href="RestaurantMenu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        🧭 دروب السعودية
+    </div>
+
+    <nav>
+        <a href="#" class="active" data-page="home">الرئيسية</a>
+        <a href="#" data-page="main">الوجهات الطبيعية</a>
+        <a href="#" data-page="appetizers">الوجهات التاريخية</a>
+        <a href="#" data-page="drinks">التجارب السياحية</a>
+        <a href="#" data-page="about">نبذة عنا</a>
+    </nav>
+</header>
+
+<!-- الصفحة الرئيسية -->
+<section id="home" class="page active-page">
+
+    <div class="hero">
+        <div class="hero-content">
+            <span class="tag">🌄 أهلاً بك في أرض التنوع والجمال</span> hero
+            <h1>دروب السعودية</h1>
+            <h2>رحلتك القادمة تبدأ من هنا</h2>
+            <p>
+                اكتشف طبيعة ساحرة ومدناً نابضة بالحياة
+                وتراثاً عريقاً وتجارب لا تُنسى في المملكة.
+            </p>
+
+            <button onclick="showPage('main')">
+                اكتشف الوجهات 🧭
+            </button>
+        </div>
+    </div>
+
+    <div class="welcome">
+        <h2> أهلاً بك في دروب السعودية</h2>
+        <p>خطط لرحلتك بين الجبال والشواطئ والواحات والمدن التاريخية.</p>
+    </div>
+
+    <div class="category-cards">
+        <div class="category-card" onclick="showPage('main')">
+            <span>🏞️</span>
+            <h3>الوجهات الطبيعية</h3>
+            <p>جبال وشواطئ ومناظر تأسر القلب</p>
+        </div>
+
+        <div class="category-card" onclick="showPage('appetizers')">
+            <span>🏛️</span>
+            <h3>الوجهات التاريخية</h3>
+            <p>رحلة بين الحكايات والآثار</p>
+        </div>
+
+        <div class="category-card" onclick="showPage('drinks')">
+            <span>🧳</span>
+            <h3>التجارب السياحية</h3>
+            <p>أنشطة وتجارب لكل المسافرين</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- الوجهات الطبيعية -->
+<section id="main" class="page">
+
+    <div class="section-heading">
+        <span>🏞️</span>
+        <h1>الوجهات الطبيعية</h1>
+        <p>طبيعة المملكة من قمم الجبال إلى زرقة البحر</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <img src="https://vid.alarabiya.net/images/2018/11/30/d66ae010-a0c4-4f1f-97d9-42a5e6f9291d/d66ae010-a0c4-4f1f-97d9-42a5e6f9291d.jpg" alt="جبال عسير">
+            <div class="food-info">
+                <h3>جبال عسير</h3>
+                <p>اكتشف المدرجات الخضراء والقرى الجبلية وأجواء أبها المعتدلة.</p>
+                <span class="price">500 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSkEcyc7azAiKNsLlDgL6MlCzAcqOBBKbTyN0QL48F29w&s=10" alt="شاطئ البحر الأحمر">
+            <div class="food-info">
+                <h3>شاطئ البحر الأحمر</h3>
+                <p>مياه فيروزية وشعاب مرجانية تمنحك تجربة بحرية مميزة.</p>
+                <span class="price"> 500 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://vid.alarabiya.net/images/2020/10/08/4a1b0959-1a5c-4d0a-8a43-e99f2630c260/4a1b0959-1a5c-4d0a-8a43-e99f2630c260_16x9_1200x676.jpeg" alt="واحة الأحساء">
+            <div class="food-info">
+                <h3>واحة الأحساء</h3>
+                <p>تجول بين النخيل والعيون التاريخية في واحدة من أجمل الواحات.</p>
+                <span class="price"> 500 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://www.rrarabia.com/sites/default/files/joomla/images/RRA/April2020/Cover-IMG_8986.jpg" alt="صحراء العلا">
+            <div class="food-info">
+                <h3>صحراء العلا</h3>
+                <p>تكوينات صخرية مذهلة وسماء مفتوحة وتجارب صحراوية فريدة.</p>
+                <span class="price">500 ريال</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- الوجهات التاريخية -->
+<section id="appetizers" class="page">
+
+    <div class="section-heading">
+        <span>🏛️</span>
+        <h1>الوجهات التاريخية</h1>
+        <p>محطات تاريخية تحكي قصص المملكة</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <img src="https://media.riyadhair.com/is/image/aviationservices/rx-discover_riyadh-diriyah-hero-v2-06082025" alt="الدرعية التاريخية">
+            <div class="food-info">
+                <h3>الدرعية التاريخية</h3>
+                <p>تعرّف على حي الطريف وعمارة الطين في مهد الدولة السعودية.</p>
+                <span class="price"> 500 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQwix4j_P_mumKlMPA_v70iZR8BYv9vPUXyYm83iJ1xAC93rUiNxJhHqe8&s=10" alt="محافظة الحريدز">
+            <div class="food-info">
+                <h3>محافظة الحريدز </h3>
+                <p>الحريق هي محافظة سعودية تقع جنوب غرب مدينة الرياض ضمن جبال طويق، وتُعرف بطبيعتها الزراعية وتاريخها العريق. </p>
+                <span class="price"> 1000 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Madain_Saleh_%286730128379%29.jpg/250px-Madain_Saleh_%286730128379%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="ناجتس">
+            <div class="food-info">
+                <h3>مدائن صالح</h3>
+                <p>شاهد المدافن النبطية المنحوتة في صخور الحجر بالعلا.</p>
+                <span class="price"> 500 ريال</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- التجارب السياحية -->
+<section id="drinks" class="page">
+
+    <div class="section-heading">
+        <span>🧳</span>
+        <h1>التجارب السياحية</h1>
+        <p>اصنع ذكرياتك مع تجارب تناسب كل رحلة</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <img src="https://media.zid.store/86611962-242b-4fef-8ec8-c21dc65650d6/f20b77a4-ed3f-4603-a611-5b5924c7d91f.png" alt="عصير">
+            <div class="food-info">
+                <h3> التطعيس</h3>
+                <p>يتم التطعيس فيك بالنفود بالمزاحميه.</p>
+                <span class="price"> 1000 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://www.diveholics.com/wp-content/uploads/2024/03/diving-experience-BG-1.webp" alt="مشروب بارد">
+            <div class="food-info">
+                <h3>رحلات البحر</h3>
+                <p> يتم الغوص فيك مع الاسماك.</p>
+                <span class="price"> 1000 ريال</span>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://cdn.platinumlist.net/upload/event-media-item/32119_tandem_skydive_palm_drop_dubai-small1760675075.jpg" alt="مشروب فواكه">
+            <div class="food-info">
+                <h3> قفز مظلي</h3>
+                <p> يتم القفز فيك مع عبدالله و انس مظليا(الهبوط السليم غير مضمون).</p>
+                <span class="price"> 1000 ريال</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- صفحة النبذة -->
+<section id="about" class="page">
+
+    <div class="section-heading">
+        <span>🧭</span>
+        <h1>من نحن؟</h1>
+        <p>تعرف على عالم دروب السعودية</p>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTjcGWkXQd9bfnp5EUqo5tnSnmsyTWU1WA1GdpC1SkFpg&s=10" alt="منظر جبلي في المملكة">
+        </div>
+
+        <div class="about-text">
+            <h2>عن دروب السعودية</h2>
+
+            <!-- نبذة عن الموقع -->
+
+            <p>فريق دروب ياخذكم في اجمل الرحلات التاريخيه و التجارب الممتعة عبر المملكة العربية السعودية في اعلى  درجات الرفاهية و المتعه العائلية
+للتواصل اتصل علئ 050505050.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <h2>🧭 دروب السعودية</h2>
+    <p>وجهتك التالية أقرب مما تتخيل</p>
+    <p class="copyright"> عمل الطالب عبد الله الغانم و انس الزومان الله يطول في اعمارهم </p>
+</footer>
+
+<script src="RestaurantMenu.js"></script>
+</body>
+</html>
+
+
